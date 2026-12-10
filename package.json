@@ -86,7 +86,7 @@
     "playwright": "^1.64.1",
     "robots-parser": "^3.0.1",
     "turndown": "^7.2.4",
-    "ws": "^8.22.0",
+    "ws": "^8.23.0",
     "zod": "^4.6.5"
   },
   "devDependencies": {
